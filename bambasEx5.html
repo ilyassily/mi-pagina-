@@ -5,7 +5,6 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Botas y Zapatillas de Fútbol</title>
 
-    <!-- ICONOS -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
 
     <link rel="stylesheet" href="bambas.css">
@@ -13,7 +12,6 @@
 
 <body>
 
-    <!-- MENÚ -->
     <header>
         <nav>
             <ul class="menu">
@@ -25,14 +23,12 @@
         </nav>
     </header>
 
-    <!-- INICIO -->
     <section id="inicio" class="inicio">
         <h1>Botas y Zapatillas de Fútbol</h1>
         <p>Tu calzado ideal para cualquier terreno.</p>
         <img src="imagbambas.png" class="banner">
     </section>
 
-    <!-- PRODUCTOS -->
     <section id="productos" class="productos">
         <h2>Productos</h2>
 
@@ -91,7 +87,6 @@
         </div>
     </section>
 
-    <!-- SERVICIOS -->
 <section id="servicios" class="servicios">
     <h2>Servicios</h2>
 
@@ -119,22 +114,36 @@
 </section>
 
 
-    <!-- CONTACTO -->
     <section id="contacto" class="contacto">
-        <h2>Contacto</h2>
-        <p>Email: <strong>inscastellet@bambasfutbol.com</strong></p>
-        <p>Ins Castellet — Sant Vicenç de Castellet</p>
+    <h2>Contacto</h2>
 
-        <p>Síguenos:</p>
+      <div class="contacto-container">
 
-        <ul class="redes">
-            <li><a href="#"><i class="fab fa-facebook"></i> Facebook</a></li>
-            <li><a href="#"><i class="fab fa-instagram"></i> Instagram</a></li>
-            <li><a href="#"><i class="fab fa-twitter"></i> Twitter</a></li>
-        </ul>
+        <div class="contacto-info">
+            <p>Email: <strong>inscastellet@bambasfutbol.com</strong></p>
+            <p>Ins Castellet — Sant Vicenç de Castellet</p>
+
+            <p>Síguenos:</p>
+
+            <ul class="redes">
+                <li><a href="#"><i class="fab fa-facebook"></i> Facebook</a></li>
+                <li><a href="#"><i class="fab fa-instagram"></i> Instagram</a></li>
+                <li><a href="#"><i class="fab fa-twitter"></i> Twitter</a></li>
+            </ul>
+        </div>
+
+        <form class="contacto-form">
+            <input type="email" placeholder="Tu correo electrónico" required>
+
+            <textarea placeholder="Escribe tu mensaje aquí..." rows="5" required></textarea>
+
+            <button type="submit" class="btn-enviar">Enviar</button>
+        </form>
+
+      </div>
     </section>
 
-    <!-- FOOTER -->
+
     <footer>
         <p>© 2025 Botas y Zapatillas de Fútbol — Ins Castellet</p>
     </footer>
